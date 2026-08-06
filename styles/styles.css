@@ -2,15 +2,18 @@
    DESIGN TOKENS
    ============================================================ */
 :root {
-  --navy:        #0a192f;
-  --navy-light:  #112240;
-  --navy-lighter:#1d3461;
-  --slate:       #8892b0;
-  --slate-light: #a8b2d8;
-  --slate-lighter:#ccd6f6;
-  --white:       #e6f1ff;
-  --teal:        #64ffda;
-  --teal-dim:    rgba(100, 255, 218, 0.1);
+  /* Monochrome: near-black canvas, grey text, white headings + accent.
+     Variable names are kept for compatibility; only the values changed
+     from the old navy/neon-teal scheme to black / grey / white. */
+  --navy:        #0d0d0d;  /* main background — near black */
+  --navy-light:  #161616;  /* raised surfaces */
+  --navy-lighter:#242424;  /* cards / hover surfaces */
+  --slate:       #a3a3a3;  /* body / muted text — mid grey */
+  --slate-light: #c7c7c7;  /* secondary text */
+  --slate-lighter:#ededed; /* headings — near white */
+  --white:       #fafafa;
+  --teal:        #ffffff;  /* accent — pure white (was neon teal) */
+  --teal-dim:    rgba(255, 255, 255, 0.08);
   --font-mono:   'SF Mono', 'Fira Code', 'Courier New', monospace;
   --transition:  all 0.25s cubic-bezier(0.645, 0.045, 0.355, 1);
 }
@@ -254,7 +257,7 @@ body > div:first-child { overflow-x: hidden; }
 .btn-outline-teal:hover {
   background: var(--teal-dim);
   transform: translateY(-2px);
-  box-shadow: 0 4px 20px rgba(100,255,218,0.15);
+  box-shadow: 0 4px 20px rgba(255,255,255,0.15);
 }
 
 /* Typing */
@@ -288,7 +291,7 @@ body > div:first-child { overflow-x: hidden; }
   font-size: 0.75rem;
   color: var(--teal);
   background: var(--teal-dim);
-  border: 1px solid rgba(100,255,218,0.2);
+  border: 1px solid rgba(255,255,255,0.2);
   border-radius: 4px;
   padding: 0.25rem 0.75rem;
   margin: 0.25rem;
@@ -335,7 +338,7 @@ body > div:first-child { overflow-x: hidden; }
 .skill-card:hover {
   transform: translateY(-4px);
   border-color: var(--teal);
-  box-shadow: 0 8px 40px rgba(100,255,218,0.07);
+  box-shadow: 0 8px 40px rgba(255,255,255,0.07);
 }
 .skill-card-top-bar {
   position: absolute;
@@ -377,7 +380,7 @@ body > div:first-child { overflow-x: hidden; }
 .skill-icon-item:hover {
   border-color: var(--teal);
   transform: translateY(-2px);
-  box-shadow: 0 4px 16px rgba(100,255,218,0.15);
+  box-shadow: 0 4px 16px rgba(255,255,255,0.15);
 }
 .skill-icon-tooltip {
   position: absolute;
@@ -458,7 +461,7 @@ body > div:first-child { overflow-x: hidden; }
 .exp-card:hover {
   border-color: var(--teal);
   transform: translateX(4px);
-  box-shadow: -4px 0 24px rgba(100,255,218,0.07);
+  box-shadow: -4px 0 24px rgba(255,255,255,0.07);
 }
 
 .exp-role {
@@ -513,7 +516,7 @@ body > div:first-child { overflow-x: hidden; }
 .edu-card:hover {
   border-color: var(--teal);
   transform: translateY(-4px);
-  box-shadow: 0 8px 32px rgba(100,255,218,0.07);
+  box-shadow: 0 8px 32px rgba(255,255,255,0.07);
 }
 .edu-school {
   color: var(--slate-lighter) !important;
@@ -538,7 +541,7 @@ body > div:first-child { overflow-x: hidden; }
   font-size: 0.75rem;
   color: var(--teal);
   background: var(--teal-dim);
-  border: 1px solid rgba(100,255,218,0.2);
+  border: 1px solid rgba(255,255,255,0.2);
   border-radius: 4px;
   padding: 0.2rem 0.6rem;
   margin-bottom: 0.75rem;
@@ -567,7 +570,7 @@ body > div:first-child { overflow-x: hidden; }
 .project-card:hover {
   transform: translateY(-6px);
   border-color: var(--teal);
-  box-shadow: 0 12px 40px rgba(100,255,218,0.1);
+  box-shadow: 0 12px 40px rgba(255,255,255,0.1);
 }
 .project-card-top {
   display: flex;
@@ -662,7 +665,7 @@ body > div:first-child { overflow-x: hidden; }
 .contact-form-field::placeholder { color: var(--slate) !important; opacity: 0.6; }
 .contact-form-field:focus {
   border-color: var(--teal) !important;
-  box-shadow: 0 0 0 2px rgba(100,255,218,0.1) !important;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.1) !important;
 }
 
 /* ============================================================
