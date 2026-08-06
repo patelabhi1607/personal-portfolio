@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { greetings, socialLinks } from "../portfolio";
+import ThemeToggle from "./ThemeToggle";
 
 const navItems = [
   { label: "About", href: "#about" },
@@ -58,7 +59,9 @@ const Sidebar = () => {
         </nav>
       </div>
 
-      <div className="sidebar-social">
+      <div className="sidebar-bottom">
+        <ThemeToggle />
+        <div className="sidebar-social">
         {socialLinks.github && (
           <a href={socialLinks.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
             <i className="fa fa-github" />
@@ -79,6 +82,7 @@ const Sidebar = () => {
             <i className="fa fa-instagram" />
           </a>
         )}
+        </div>
       </div>
     </aside>
   );
