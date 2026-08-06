@@ -28,7 +28,7 @@ const Education = () => {
                     alignItems: "flex-start",
                   }}
                 >
-                  <span style={{ color: "var(--teal)", flexShrink: 0 }}>▹</span>
+                  <span style={{ color: "var(--accent)", flexShrink: 0 }}>▹</span>
                   {b}
                 </li>
               ))}

@@ -13,7 +13,7 @@ const GithubProfileCard = ({ avatar_url, bio, location }: GithubUserType) => {
             width: "80px",
             height: "80px",
             borderRadius: "50%",
-            border: "2px solid var(--teal)",
+            border: "2px solid var(--border-2)",
             flexShrink: 0,
             objectFit: "cover",
             objectPosition: "center 10%",
@@ -28,7 +28,7 @@ const GithubProfileCard = ({ avatar_url, bio, location }: GithubUserType) => {
           </p>
           {location && (
             <p style={{ color: "var(--slate)", fontSize: "0.8rem", fontFamily: "var(--font-mono)", margin: 0 }}>
-              <span style={{ color: "var(--teal)", marginRight: "0.5rem" }}>◆</span>
+              <span style={{ color: "var(--accent)", marginRight: "0.5rem" }}>◆</span>
               {location}
             </p>
           )}

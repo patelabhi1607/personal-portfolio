@@ -314,6 +314,19 @@ body::before {
 /* ============================================================
    CONTACT + GITHUB CARD + FOOTER
    ============================================================ */
+.contact-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 560px) { .contact-row { grid-template-columns: 1fr; } }
+.contact-form-field {
+  width: 100%; display: block;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  padding: 0.85rem 1rem; margin-bottom: 1rem;
+  color: var(--text); font-family: inherit; font-size: 0.95rem;
+  backdrop-filter: blur(8px); transition: var(--transition);
+}
+.contact-form-field::placeholder { color: var(--text-3); }
+.contact-form-field:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--ring); }
+textarea.contact-form-field { resize: vertical; min-height: 150px; line-height: 1.6; }
+
 .contact-section { padding: 2.5rem; text-align: center; }
 .contact-overline {
   font-family: var(--font-mono); font-size: 0.8rem; margin-bottom: 0.75rem;

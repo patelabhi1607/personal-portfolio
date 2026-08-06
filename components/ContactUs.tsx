@@ -54,36 +54,39 @@ const ContactUs = () => {
 
       {status === "success" ? (
         <div style={{
-          background: "rgba(100,255,218,0.05)",
-          border: "1px solid rgba(100,255,218,0.3)",
-          borderRadius: "8px",
+          background: "var(--surface)",
+          border: "1px solid var(--border-2)",
+          borderRadius: "12px",
           padding: "2rem",
           textAlign: "center",
+          backdropFilter: "blur(8px)",
         }}>
-          <p style={{ color: "var(--teal)", fontFamily: "var(--font-mono)", fontSize: "1rem", margin: 0 }}>
+          <p style={{ color: "var(--accent)", fontFamily: "var(--font-mono)", fontSize: "1rem", margin: 0 }}>
             ✓ Thanks! I&apos;ll get back to you soon.
           </p>
         </div>
       ) : (
         <form ref={form} onSubmit={sendEmail}>
-          <input
-            className="contact-form-field"
-            type="text"
-            name="user_name"
-            placeholder="Your name"
-            value={values.user_name}
-            onChange={handleChange}
-            required
-          />
-          <input
-            className="contact-form-field"
-            type="email"
-            name="user_email"
-            placeholder="Email address"
-            value={values.user_email}
-            onChange={handleChange}
-            required
-          />
+          <div className="contact-row">
+            <input
+              className="contact-form-field"
+              type="text"
+              name="user_name"
+              placeholder="Your name"
+              value={values.user_name}
+              onChange={handleChange}
+              required
+            />
+            <input
+              className="contact-form-field"
+              type="email"
+              name="user_email"
+              placeholder="Email address"
+              value={values.user_email}
+              onChange={handleChange}
+              required
+            />
+          </div>
           <textarea
             className="contact-form-field"
             name="user_message"
