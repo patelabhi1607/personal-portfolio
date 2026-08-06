@@ -173,6 +173,11 @@ export const experience: ExperienceType[] = [
 
 export const projects: ProjectType[] = [
   {
+    name: "JobPilot — AI Job Application Platform",
+    desc: "An AI job-search platform where every decision is derived per user — nothing hardcoded. Target roles are induced from the live job market fused with your own work history; a transparent Response Likelihood score (ATS keyword coverage, requirement fit, freshness, competition, profile completeness) estimates callback odds, and résumé tailoring closes the gaps and re-scores to show the before→after lift. Real, key-free job ingestion (Remotive, RemoteOK, public Greenhouse/Lever boards) with cross-source dedupe; per-user target companies; nightly timezone-aware auto-apply on a distributed-locked scheduler with a full event log; an MV3 browser extension that autofills any employer form by its own structure (and never submits); and a two-theme UI. FastAPI + SQLAlchemy async + PostgreSQL + Redis + Claude (mock-fallback) + React/TypeScript, fully containerized.",
+    github: "https://github.com/patelabhi1607/jobpilot",
+  },
+  {
     name: "Grounded RAG Pipeline",
     desc: "Production-grade Retrieval-Augmented Generation system built for grounded, bounded — not \"zero\" — hallucination: structure-aware chunking, hybrid retrieval (BM25 + dense HNSW) fused with Reciprocal Rank Fusion, two-stage cross-encoder reranking, citation-backed answers via Anthropic's Citations API, NLI groundedness verification with confidence-based abstention, a Redis semantic cache, continuous evals (recall@k / nDCG / MRR / abstention-F1), per-query audit trails with trace waterfalls, and a fine-tuning subsystem (embedder / reranker / generator with a leakage-guarded data pipeline). FastAPI + Celery + OpenSearch + PostgreSQL + Redis + React/TypeScript, fully containerized.",
     github: "https://github.com/patelabhi1607/rag_pipeline",
@@ -183,21 +188,6 @@ export const projects: ProjectType[] = [
     github: "https://github.com/patelabhi1607/iam_platform",
   },
   {
-    name: "Auth System API",
-    desc: "JWT authentication with refresh-token rotation and reuse detection, RBAC, Redis-backed token revocation, and a full password-reset flow. FastAPI + PostgreSQL + Redis with a React/TypeScript frontend, fully containerized.",
-    github: "https://github.com/patelabhi1607/auth_system_api",
-  },
-  {
-    name: "Rate Limiter API",
-    desc: "Production-grade rate limiting in FastAPI with 4 algorithms (Token Bucket, Sliding Window, Fixed Window, Leaky Bucket) implemented as atomic Redis Lua scripts. Per-route rules, per-user-tier limits, admin CRUD API, Prometheus metrics, and PostgreSQL audit log.",
-    github: "https://github.com/patelabhi1607/rate_limiter_api",
-  },
-  {
-    name: "URL Shortener (AI)",
-    desc: "Bitly-style shortener where Claude generates semantic slugs from the destination page, with Redis cache-aside redirects, click analytics (device/browser/geo + time series), QR codes, link expiration and click limits, password-protected links, an AI phishing/safety check, and UTM building. FastAPI + PostgreSQL + Redis + React/TypeScript.",
-    github: "https://github.com/patelabhi1607/url_shortener_ai",
-  },
-  {
     name: "Real-time Chat API",
     desc: "WhatsApp-class chat backend using Kafka as a durable, ordered message log and Redis Pub/Sub for cross-instance WebSocket fan-out. Direct + group chats, presence, typing indicators, read receipts, reactions, replies, edit/delete, message search, and group admin. FastAPI + WebSockets + PostgreSQL + Redis + Kafka + React/TypeScript.",
     github: "https://github.com/patelabhi1607/realtime_chat_api",
@@ -206,12 +196,6 @@ export const projects: ProjectType[] = [
     name: "Payment System API",
     desc: "Stripe-style payment backend demonstrating idempotency keys (no double charges), cryptographically signed webhook verification, and a Kafka event stream fanned out to independent, idempotent consumers for receipts, double-entry ledger, and analytics. Refunds, subscriptions, and PCI-safe design. FastAPI + PostgreSQL + Redis + Kafka + React/TypeScript.",
     github: "https://github.com/patelabhi1607/payment_system_api",
-  },
-  {
-    name: "Developer Portfolio",
-    desc: "Personal portfolio built with Next.js, TypeScript, and Bootstrap featuring Lottie animations, Iconify skill icons, and GitHub GraphQL integration.",
-    github: "https://github.com/patelabhi1607/personal-portfolio",
-    link: "https://personal-portfolio-fawn-seven-44.vercel.app",
   },
 ];
 
