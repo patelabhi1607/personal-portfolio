@@ -173,6 +173,11 @@ export const experience: ExperienceType[] = [
 
 export const projects: ProjectType[] = [
   {
+    name: "Grounded RAG Pipeline",
+    desc: "Production-grade Retrieval-Augmented Generation system built for grounded, bounded — not \"zero\" — hallucination: structure-aware chunking, hybrid retrieval (BM25 + dense HNSW) fused with Reciprocal Rank Fusion, two-stage cross-encoder reranking, citation-backed answers via Anthropic's Citations API, NLI groundedness verification with confidence-based abstention, a Redis semantic cache, continuous evals (recall@k / nDCG / MRR / abstention-F1), per-query audit trails with trace waterfalls, and a fine-tuning subsystem (embedder / reranker / generator with a leakage-guarded data pipeline). FastAPI + Celery + OpenSearch + PostgreSQL + Redis + React/TypeScript, fully containerized.",
+    github: "https://github.com/patelabhi1607/rag_pipeline",
+  },
+  {
     name: "IAM Platform",
     desc: "Comprehensive identity & access management covering every authentication method (password, JWT with refresh rotation, sessions, API keys, PATs, TOTP 2FA, passkeys/WebAuthn, magic links, OAuth2 social login, an OAuth2 provider with PKCE + device flow, and SAML) and every authorization model (RBAC with role hierarchy, ABAC policy engine, ReBAC/Zanzibar, ACLs, ownership, multi-tenancy) behind a unified policy decision point. FastAPI + PostgreSQL + Redis + React/TypeScript.",
     github: "https://github.com/patelabhi1607/iam_platform",
