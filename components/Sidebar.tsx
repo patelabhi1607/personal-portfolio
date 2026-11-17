@@ -37,10 +37,11 @@ const Sidebar = () => {
       <div>
         <a href="#about" style={{ textDecoration: "none" }}>
           <h1 className="sidebar-name">{greetings.name}</h1>
-          <h2 className="sidebar-tagline">Backend & AI Engineer</h2>
+          <h2 className="sidebar-tagline">Backend · AI · Security Engineer</h2>
         </a>
         <p className="sidebar-bio">
-          I build scalable web apps and observability integrations for enterprise platforms.
+          Backend, applied-AI, and security engineer — distributed systems, RAG & agentic AI, and
+          IAM for enterprise platforms.
         </p>
 
         <nav>

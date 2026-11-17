@@ -15,7 +15,7 @@ export const greetings: GreetingsType = {
   name: "Abhishek Patel",
   title: "Hi all, I'm Abhishek",
   description:
-    "Senior Backend & AI Engineer with 6+ years building scalable distributed systems, event-driven architectures, and production GenAI applications. Specialist in Python (FastAPI, Django), RAG pipelines, LLM integrations, Splunk platform engineering, and enterprise observability.",
+    "Senior Software Engineer specializing in backend, applied AI, and security — 6 years building distributed systems, microservices, and event-driven architectures in Python (FastAPI, Django, Kafka, Kubernetes). I pair GenAI engineering (RAG, agentic workflows, MCP, LLM evaluation) with hands-on security: IAM for a multi-tenant SaaS platform at 6sense, SIEM integrations at Qualys, and 25+ Splunk apps. Creator of Splunkbase, a large-scale enterprise app marketplace.",
   resumeLink:
     "https://docs.google.com/document/d/14ixR5X48mip23jT-PdJit7stRGBG6CkP-os26Ykq1AY/edit",
 };
@@ -36,57 +36,75 @@ export const socialLinks: SocialLinksType = {
 
 export const skillsSection: SkillsSectionType = {
   title: "What I do",
-  subTitle: "BACKEND & AI ENGINEER BUILDING PRODUCTION-GRADE SYSTEMS IN THE AGE OF AI",
+  subTitle: "SENIOR SOFTWARE ENGINEER — BACKEND, APPLIED AI & SECURITY",
   data: [
     {
-      title: "Backend Engineering",
+      title: "Backend & Distributed Systems",
       lottieAnimationFile: "/lottie/skills/fullstack.json",
       skills: [
-        emoji("⚡ Building high-throughput async APIs with FastAPI, Django, and Flask at scale"),
-        emoji("⚡ Designing event-driven microservices using Kafka, RabbitMQ, WebSockets & Celery"),
-        emoji("⚡ Engineering fault-tolerant data pipelines with back-pressure, caching & compression"),
+        emoji("⚡ Building high-throughput async APIs with FastAPI, Django & Flask (Python 3 asyncio)"),
+        emoji("⚡ Designing event-driven microservices with Kafka, RabbitMQ, Celery & WebSockets"),
+        emoji("⚡ Multi-tenant SaaS with idempotency, rate limiting, caching & back-pressure"),
       ],
       softwareSkills: [
-        { skillName: "Python",      iconifyTag: "logos:python" },
-        { skillName: "FastAPI",     iconifyTag: "logos:fastapi-icon" },
-        { skillName: "Django",      iconifyTag: "vscode-icons:file-type-django" },
-        { skillName: "Flask",       iconifyTag: "skill-icons:flask-dark" },
-        { skillName: "GraphQL",     iconifyTag: "logos:graphql" },
-        { skillName: "Kafka",       iconifyTag: "simple-icons:apachekafka" },
-        { skillName: "RabbitMQ",    iconifyTag: "logos:rabbitmq-icon" },
-        { skillName: "PostgreSQL",  iconifyTag: "logos:postgresql" },
-        { skillName: "MongoDB",     iconifyTag: "logos:mongodb-icon" },
-        { skillName: "Redis",       iconifyTag: "logos:redis" },
-        { skillName: "Elasticsearch", iconifyTag: "logos:elasticsearch" },
-        { skillName: "gRPC",        iconifyTag: "devicon:grpc" },
+        { skillName: "Python",     iconifyTag: "logos:python" },
+        { skillName: "FastAPI",    iconifyTag: "logos:fastapi-icon" },
+        { skillName: "Django",     iconifyTag: "logos:django-icon" },
+        { skillName: "Flask",      iconifyTag: "skill-icons:flask-dark" },
+        { skillName: "Celery",     iconifyTag: "simple-icons:celery" },
+        { skillName: "Kafka",      iconifyTag: "simple-icons:apachekafka" },
+        { skillName: "RabbitMQ",   iconifyTag: "logos:rabbitmq-icon" },
+        { skillName: "PostgreSQL", iconifyTag: "logos:postgresql" },
+        { skillName: "MongoDB",    iconifyTag: "logos:mongodb-icon" },
+        { skillName: "Redis",      iconifyTag: "logos:redis" },
+        { skillName: "GraphQL",    iconifyTag: "logos:graphql" },
+        { skillName: "gRPC",       iconifyTag: "devicon:grpc" },
       ],
     },
     {
       title: "AI / GenAI Engineering",
       lottieAnimationFile: "/lottie/skills/ethereum.json",
       skills: [
-        emoji("⚡ Building production RAG pipelines with LangChain, LlamaIndex & vector databases"),
-        emoji("⚡ Integrating and orchestrating LLMs (Claude, GPT-4, Llama 3) with tool calling & agents"),
-        emoji("⚡ Designing AI-powered automation workflows with embeddings, semantic search & prompt engineering"),
+        emoji("⚡ Production RAG — hybrid retrieval (HNSW), reranking, semantic caching & hallucination mitigation"),
+        emoji("⚡ Agentic workflows & MCP (Claude Code, Devin); prompt engineering & tool calling"),
+        emoji("⚡ LLM evaluation harnesses and LoRA fine-tuning served on vLLM"),
       ],
       softwareSkills: [
+        { skillName: "Claude",      iconifyTag: "simple-icons:claude" },
         { skillName: "LangChain",   iconifyTag: "simple-icons:langchain" },
-        { skillName: "Python",      iconifyTag: "logos:python" },
         { skillName: "OpenAI",      iconifyTag: "simple-icons:openai" },
         { skillName: "HuggingFace", iconifyTag: "logos:hugging-face-icon" },
         { skillName: "Pinecone",    iconifyTag: "logos:pinecone" },
-        { skillName: "Cloudflare",  iconifyTag: "logos:cloudflare-icon" },
+        { skillName: "PyTorch",     iconifyTag: "logos:pytorch-icon" },
         { skillName: "Pandas",      iconifyTag: "logos:pandas-icon" },
         { skillName: "NumPy",       iconifyTag: "logos:numpy" },
+      ],
+    },
+    {
+      title: "Security & IAM",
+      lottieAnimationFile: "/lottie/skills/cloudinfra.json",
+      skills: [
+        emoji("⚡ IAM for multi-tenant SaaS: Just-In-Time access, SSO & TOTP/MFA (Descope, Auth0)"),
+        emoji("⚡ Every auth method behind one Principal — OAuth2/OIDC, SAML 2.0, WebAuthn passkeys, JWT"),
+        emoji("⚡ Policy engine with RBAC, ReBAC (Zanzibar-style) & ABAC; secure coding & vuln remediation"),
+      ],
+      softwareSkills: [
+        { skillName: "Auth0",    iconifyTag: "logos:auth0-icon" },
+        { skillName: "Okta",     iconifyTag: "logos:okta" },
+        { skillName: "Keycloak", iconifyTag: "simple-icons:keycloak" },
+        { skillName: "JWT",      iconifyTag: "logos:jwt-icon" },
+        { skillName: "OIDC",     iconifyTag: "simple-icons:openid" },
+        { skillName: "WebAuthn", iconifyTag: "simple-icons:webauthn" },
+        { skillName: "OWASP",    iconifyTag: "simple-icons:owasp" },
       ],
     },
     {
       title: "Cloud, DevOps & Observability",
       lottieAnimationFile: "/lottie/skills/cloudinfra.json",
       skills: [
-        emoji("⚡ Orchestrating containerised workloads with Docker & Kubernetes on AWS"),
-        emoji("⚡ Engineering 25+ Splunk apps/add-ons and DataDog integrations for enterprise SIEM"),
-        emoji("⚡ Building robust CI/CD pipelines with GitHub Actions, Bamboo & OpenTelemetry tracing"),
+        emoji("⚡ Containerised workloads on Kubernetes (Devtron, CronJobs) & AWS (EC2, S3, Lambda)"),
+        emoji("⚡ 25+ Splunk apps (ES, ITSI) and SIEM integrations for threat detection"),
+        emoji("⚡ CI/CD pipelines with Datadog, Prometheus & OpenTelemetry tracing"),
       ],
       softwareSkills: [
         { skillName: "AWS",            iconifyTag: "logos:aws" },
@@ -94,8 +112,10 @@ export const skillsSection: SkillsSectionType = {
         { skillName: "Kubernetes",     iconifyTag: "logos:kubernetes" },
         { skillName: "GitHub Actions", iconifyTag: "logos:github-actions" },
         { skillName: "Splunk",         iconifyTag: "simple-icons:splunk" },
-        { skillName: "DataDog",        iconifyTag: "logos:datadog" },
+        { skillName: "Datadog",        iconifyTag: "logos:datadog" },
+        { skillName: "Prometheus",     iconifyTag: "logos:prometheus" },
         { skillName: "Grafana",        iconifyTag: "logos:grafana" },
+        { skillName: "OpenSearch",     iconifyTag: "logos:opensearch" },
         { skillName: "Nginx",          iconifyTag: "logos:nginx" },
       ],
     },
@@ -103,41 +123,40 @@ export const skillsSection: SkillsSectionType = {
 };
 
 export const SkillBars: SkillBarsType[] = [
-  { Stack: "Backend (Python / FastAPI / Django)",        progressPercentage: "95" },
-  { Stack: "SIEM & Observability (Splunk / DataDog)",    progressPercentage: "92" },
-  { Stack: "AI / GenAI (RAG / LLMs / Agents)",          progressPercentage: "85" },
-  { Stack: "Cloud & DevOps (AWS / Docker / K8s)",       progressPercentage: "82" },
-  { Stack: "Data & Messaging (Kafka / Redis / Elastic)", progressPercentage: "80" },
+  { Stack: "Backend & Distributed Systems (Python / FastAPI / Django)", progressPercentage: "95" },
+  { Stack: "Security Observability (Splunk ES/ITSI · Datadog)",         progressPercentage: "90" },
+  { Stack: "Security & IAM (OAuth2 / SAML / RBAC·ReBAC·ABAC)",          progressPercentage: "88" },
+  { Stack: "AI / GenAI (RAG / Agents / LLM Eval)",                     progressPercentage: "88" },
+  { Stack: "Cloud & DevOps (Kubernetes / AWS / Docker)",               progressPercentage: "82" },
 ];
 
 export const educationInfo: EducationType[] = [
   {
-    schoolName: "Dharamsinh Desai University",
-    subHeader: "Bachelor of Technology in Information Technology",
-    duration: "September 2017 – April 2021",
-    desc: "Graduated with Grade A in a comprehensive program focused on software engineering, data structures, algorithms, and modern web technologies.",
-    grade: "Grade A",
+    schoolName: "Dharmsinh Desai University",
+    subHeader: "B.E. in Information Technology — CGPA 8.11",
+    duration: "June 2017 – June 2021",
+    desc: "Bachelor of Engineering focused on software engineering, data structures, algorithms, and systems. Nadiad, Gujarat, India.",
+    grade: "CGPA 8.11",
     descBullets: [
-      "Studied advanced data structures, algorithms, and system design.",
-      "Developed proficiency in Python, Java, and web technologies.",
-      "Built a Smart Attendance System using Flask and Neural Networks as a final-year project.",
-      "Participated in hackathons and coding competitions at the university level.",
+      "AWS Certified Developer (in progress) · Meta Back-End Developer Professional Certificate · Deep Learning Specialization (DeepLearning.AI)",
+      "500+ LeetCode problems solved · 5★ HackerRank (Python, Problem Solving)",
+      "Ranked 3rd in NCAT (National Creativity & Aptitude Test) — represented the university nationally",
     ],
   },
 ];
 
 export const experience: ExperienceType[] = [
   {
-    role: "Software Engineer — Backend & AI",
-    company: "GlobalLogic",
+    role: "Senior Software Engineer",
+    company: "Hitachi Digital (ex-GlobalLogic) · Client: 6sense",
     companyLogo: "/img/icons/common/globallogic_logo.svg",
     date: "May 2026 – Present",
-    desc: "Building backend APIs and AI/GenAI integrations for an enterprise revenue-AI platform as part of the Platform Apps Team.",
+    desc: "Backend, IAM, and applied-AI engineering on the Platform Apps team for 6sense's multi-tenant B2B SaaS revenue platform.",
     descBullets: [
-      "Develop and maintain backend APIs supporting core product workflows on an enterprise revenue-AI platform.",
-      "Build automation tooling and services that streamline recurring engineering and data workflows, reducing manual effort.",
-      "Integrate LLM and RAG-based approaches using LangChain & LlamaIndex to enhance product intelligence and automation.",
-      "Contribute end-to-end across backend APIs and frontend (React) integration for selected product features.",
+      "Build backend services in Python 3, Django & FastAPI for a multi-tenant B2B SaaS platform, deployed on Kubernetes via Devtron with scheduled CronJobs and Swagger-generated service clients.",
+      "Built Just-In-Time (JIT) access — an IAM capability on Descope letting users switch organizations without re-authenticating; added TOTP-based MFA to strengthen account security.",
+      "Developed an event-driven signals pipeline on Kafka that emits signals whenever new activity occurs within an organization.",
+      "Created an agentic AI workflow (Claude Code, Devin) that remediates vulnerable code paths and accelerates delivery, with tools connected via MCP (Model Context Protocol).",
     ],
   },
   {
@@ -145,11 +164,10 @@ export const experience: ExperienceType[] = [
     company: "Qualys",
     companyLogo: "/img/icons/common/qualys_logo.svg",
     date: "Dec 2025 – Apr 2026",
-    desc: "Enhanced Qualys Connectors and SIEM integrations for reliable security data ingestion, normalization, and correlation across enterprise security platforms.",
+    desc: "Strengthened Qualys Connectors and SIEM integrations for reliable security data ingestion and correlation across enterprise security platforms.",
     descBullets: [
-      "Developed and enhanced Qualys Connectors and SIEM integrations for multi-platform security data ingestion.",
-      "Built scalable backend services for real-time security event processing in cloud-based environments.",
-      "Improved observability, integration efficiency, and performance across Qualys cloud security infrastructure.",
+      "Developed and enhanced Qualys Connectors and SIEM integrations, enabling reliable security data ingestion, normalization, and correlation across multiple security platforms.",
+      "Built scalable backend services for real-time security event processing, improving observability, integration efficiency, and performance in cloud-based security environments.",
     ],
   },
   {
@@ -157,16 +175,14 @@ export const experience: ExperienceType[] = [
     company: "Crest Data Systems",
     companyLogo: "/img/icons/common/crest_data_systems_logo.jpeg",
     date: "Dec 2020 – Nov 2025",
-    desc: "Led backend and full-stack development of Splunkbase and 25+ enterprise Splunk apps/add-ons, and built DataDog integrations improving monitoring efficiency for Fortune 500 clients.",
+    desc: "Created Splunkbase and led backend/full-stack development of 25+ enterprise Splunk apps, SIEM integrations, and internal platforms for Fortune 500 clients.",
     descBullets: [
-      "Architected Splunkbase — a large-scale enterprise marketplace — using Django, PostgreSQL, Kubernetes, and event-driven workflows.",
-      "Engineered a VM Management System (Python + ReactJS) reducing deployment time by 40%; built REST APIs with MongoDB, Redis caching, and Docker.",
-      "Led the Splunk App Review Portal (TypeScript, Next.js, Django), increasing submission processing speed by 50%.",
-      "Delivered 25+ Splunk apps & add-ons with dashboards, alerting, correlation searches, and ES/ITSI integrations.",
-      "Designed DataDog and Cisco Splunk integrations improving monitoring efficiency by 25%.",
-      "Integrated LangChain, LlamaIndex, and Cloudflare to deliver actionable intelligence across observability workflows.",
-      "Implemented back-pressure and compression for high-volume data ingestion, reducing memory usage by 15%.",
-      "Resolved 100+ high-priority customer issues consistently exceeding SLA expectations.",
+      "Led backend and UI development of Splunkbase, architecting Django services with PostgreSQL, event-driven workflows, and Kubernetes deployments.",
+      "Led end-to-end development of 25+ Splunk apps and add-ons (dashboards, parsing, alerting, threat-detection correlation searches) integrated with Enterprise Security (ES), ITSI, and Observability.",
+      "Designed Datadog and Cisco Splunk integrations; optimized data transfer and load balancing, improving monitoring efficiency by 25%.",
+      "Implemented back-pressure and compression for high-volume ingestion, cutting memory usage by 15%.",
+      "Built the Splunk App Review Portal (TypeScript, Next.js, Django), increasing submission processing speed by 50% under high load.",
+      "Engineered a Virtual Machine Management System (Python, React, MongoDB, Redis, Docker), reducing deployment time by 40%; resolved 100+ high-priority customer issues within SLA.",
     ],
   },
 ];
@@ -174,17 +190,17 @@ export const experience: ExperienceType[] = [
 export const projects: ProjectType[] = [
   {
     name: "JobPilot — AI Job Application Platform",
-    desc: "An AI job-search platform where every decision is derived per user — nothing hardcoded. Target roles are induced from the live job market fused with your own work history; a transparent Response Likelihood score (ATS keyword coverage, requirement fit, freshness, competition, profile completeness) estimates callback odds, and résumé tailoring closes the gaps and re-scores to show the before→after lift. Real, key-free job ingestion (Remotive, RemoteOK, public Greenhouse/Lever boards) with cross-source dedupe; per-user target companies; nightly timezone-aware auto-apply on a distributed-locked scheduler with a full event log; an MV3 browser extension that autofills any employer form by its own structure (and never submits); and a two-theme UI. FastAPI + SQLAlchemy async + PostgreSQL + Redis + Claude (mock-fallback) + React/TypeScript, fully containerized.",
+    desc: "Ingests live postings (Greenhouse, Lever, Remotive), infers target roles from the user's profile and GitHub, and ranks jobs by an explainable 0–100 Response Likelihood score. Uses Claude to tailor ATS résumés and cover letters per job, runs a nightly auto-apply scheduler with a full audit log, and ships an MV3 browser extension that fills employer forms but never submits. FastAPI + PostgreSQL + Redis + Claude + React/TypeScript.",
     github: "https://github.com/patelabhi1607/jobpilot",
   },
   {
     name: "Grounded RAG Pipeline",
-    desc: "Production-grade Retrieval-Augmented Generation system built for grounded, bounded — not \"zero\" — hallucination: structure-aware chunking, hybrid retrieval (BM25 + dense HNSW) fused with Reciprocal Rank Fusion, two-stage cross-encoder reranking, citation-backed answers via Anthropic's Citations API, NLI groundedness verification with confidence-based abstention, a Redis semantic cache, continuous evals (recall@k / nDCG / MRR / abstention-F1), per-query audit trails with trace waterfalls, and a fine-tuning subsystem (embedder / reranker / generator with a leakage-guarded data pipeline). FastAPI + Celery + OpenSearch + PostgreSQL + Redis + React/TypeScript, fully containerized.",
+    desc: "Hybrid retrieval (BM25 + embeddings in an HNSW index, fused via Reciprocal Rank Fusion), cross-encoder reranking, and semantic caching; answers carry citations, pass an NLI groundedness check, and abstain when retrieval confidence is low. A continuous LLM-eval harness (recall@k / nDCG / MRR / faithfulness / abstention-F1) and a fine-tuning subsystem (embedder, reranker, LoRA generator) with leakage-guarded splits — p50 591 ms / p95 1.0 s with per-stage tracing. FastAPI + Celery + OpenSearch + PostgreSQL + Redis + Claude + vLLM.",
     github: "https://github.com/patelabhi1607/rag_pipeline",
   },
   {
-    name: "IAM Platform",
-    desc: "Comprehensive identity & access management covering every authentication method (password, JWT with refresh rotation, sessions, API keys, PATs, TOTP 2FA, passkeys/WebAuthn, magic links, OAuth2 social login, an OAuth2 provider with PKCE + device flow, and SAML) and every authorization model (RBAC with role hierarchy, ABAC policy engine, ReBAC/Zanzibar, ACLs, ownership, multi-tenancy) behind a unified policy decision point. FastAPI + PostgreSQL + Redis + React/TypeScript.",
+    name: "Multi-Tenant IAM Platform",
+    desc: "Unifies every major auth method behind one Principal abstraction — JWT rotation with reuse detection, TOTP + recovery codes, WebAuthn passkeys, magic links, OIDC social login, SAML 2.0 SSO, and an OAuth2 provider (PKCE, device flow). A Policy Decision Point combines RBAC, ACL, ownership, Zanzibar-style ReBAC, and ABAC with deny-overrides, returning the deciding model and a full decision trace. FastAPI + PostgreSQL + Redis + React/TypeScript.",
     github: "https://github.com/patelabhi1607/iam_platform",
   },
   {
@@ -215,21 +231,24 @@ export const feedbacks: FeedbackType[] = [
 export const showContactUs: boolean = true;
 
 export const seoData: SEODataType = {
-  title: "Abhishek Patel — Full Stack Engineer",
+  title: "Abhishek Patel — Senior Software Engineer (Backend · AI · Security)",
   description:
-    "Full Stack Engineer specializing in Python, Django, React, Splunk, and DataDog integrations.",
+    "Senior Software Engineer specializing in backend, applied AI, and security. Python, FastAPI, Django, Kafka, Kubernetes, RAG & agentic AI, IAM (OAuth2/SAML/RBAC), and Splunk/SIEM.",
   author: "Abhishek Patel",
   image:
     "https://avatars.githubusercontent.com/u/51072743?s=400&u=6c8267aec613ac8d3c5069a411e6e30965cbc72e&v=4",
   url: "https://personal-portfolio-fawn-seven-44.vercel.app",
   keywords: [
-    "Abhishek",
     "Abhishek Patel",
-    "Portfolio",
-    "Full Stack",
+    "Senior Software Engineer",
+    "Backend Engineer",
+    "AI Engineer",
+    "GenAI",
+    "RAG",
+    "IAM",
+    "Security",
+    "Python",
+    "FastAPI",
     "Splunk",
-    "DataDog",
-    "Django",
-    "React",
   ],
 };

@@ -2,12 +2,11 @@ import React from "react";
 import { projects } from "../portfolio";
 
 const techTags: Record<string, string[]> = {
-  "Real-Time Chat App with AI":  ["FastAPI", "WebSockets", "LangChain", "Llama 3", "Redis", "Docker"],
-  "GenAI Document Summarizer":   ["LangChain", "LlamaIndex", "Llama 3", "FastAPI", "Python"],
-  "Smart Attendance System":     ["Flask", "Python", "Siamese NN", "OpenCV"],
-  "Micro E-Commerce Platform":   ["Django", "Python", "Stripe", "PostgreSQL"],
-  "Music Controller (Real-Time)":["Django", "React", "WebSockets", "Channels"],
-  "Developer Portfolio":         ["Next.js", "TypeScript", "Bootstrap"],
+  "JobPilot — AI Job Application Platform": ["FastAPI", "PostgreSQL", "Redis", "Claude", "React", "MV3 Extension"],
+  "Grounded RAG Pipeline":                  ["FastAPI", "Celery", "OpenSearch", "vLLM", "Claude", "Redis"],
+  "Multi-Tenant IAM Platform":              ["FastAPI", "PostgreSQL", "OAuth2", "SAML", "WebAuthn", "React"],
+  "Real-time Chat API":                     ["FastAPI", "WebSockets", "Kafka", "Redis", "PostgreSQL"],
+  "Payment System API":                     ["FastAPI", "Kafka", "PostgreSQL", "Redis", "Stripe"],
 };
 
 const Projects = () => {

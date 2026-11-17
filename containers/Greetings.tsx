@@ -4,9 +4,9 @@ import { greetings } from "../portfolio";
 const roles = [
   "Backend Engineer",
   "AI / GenAI Engineer",
-  "RAG & LLM Specialist",
-  "Splunk & DataDog Expert",
-  "Distributed Systems Builder",
+  "Security & IAM Engineer",
+  "RAG & Agentic AI Builder",
+  "Distributed Systems Engineer",
 ];
 
 const TypingText = () => {
