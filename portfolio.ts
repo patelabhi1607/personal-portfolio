@@ -139,7 +139,7 @@ export const educationInfo: EducationType[] = [
     desc: "Bachelor of Engineering focused on software engineering, data structures, algorithms, and systems. Nadiad, Gujarat, India.",
     grade: "CGPA 8.11",
     descBullets: [
-      "AWS Certified Developer (in progress) · Meta Back-End Developer Professional Certificate · Deep Learning Specialization (DeepLearning.AI)",
+      "AWS Certified Developer (in progress)",
       "500+ LeetCode problems solved · 5★ HackerRank (Python, Problem Solving)",
       "Ranked 3rd in NCAT (National Creativity & Aptitude Test) — represented the university nationally",
     ],
@@ -155,6 +155,26 @@ export const certifications: CertificationType[] = [
     credentialId: "c8d99605-ed48-451f-8bf2-4a49cc7db098",
     credentialUrl: "https://www.credly.com/badges/c8d99605-ed48-451f-8bf2-4a49cc7db098",
     badge: "/img/certifications/claude-certified-associate-foundations.png",
+  },
+  {
+    name: "Software Architecture",
+    issuer: "University of Alberta (Coursera)",
+    issued: "Apr 2023",
+    credentialId: "6GSDCSM6R69N",
+    credentialUrl: "https://www.coursera.org/account/accomplishments/verify/6GSDCSM6R69N",
+  },
+  {
+    name: "Back-End Development Coursework",
+    issuer: "Meta (Coursera) · 6 course certificates",
+    issued: "Sep 2022 – May 2023",
+    courses: [
+      { name: "Django Web Framework", url: "https://www.coursera.org/account/accomplishments/verify/N63LJGH3YLHC" },
+      { name: "APIs", url: "https://www.coursera.org/account/accomplishments/verify/FPJW9V5MZ36T" },
+      { name: "Databases for Back-End", url: "https://www.coursera.org/account/accomplishments/verify/YPMEPU59USF4" },
+      { name: "Programming in Python", url: "https://www.coursera.org/account/accomplishments/verify/Y3PTAXE4E2PK" },
+      { name: "Version Control", url: "https://www.coursera.org/account/accomplishments/verify/J98XYJBU9NF9" },
+      { name: "Intro to Back-End Development", url: "https://www.coursera.org/account/accomplishments/verify/FVBPPE5A8XYB" },
+    ],
   },
 ];
 

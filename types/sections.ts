@@ -68,8 +68,9 @@ export type CertificationType = {
   issued: string;
   expires?: string;
   credentialId?: string;
-  credentialUrl: string;
+  credentialUrl?: string;
   badge?: string;
+  courses?: { name: string; url: string }[];
 };
 
 // * EXPERIENCE SECTION
