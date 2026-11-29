@@ -8,6 +8,7 @@ const Greetings = dynamic(() => import("../containers/Greetings"));
 const Skills = dynamic(() => import("../containers/Skills"));
 const Proficiency = dynamic(() => import("../containers/Proficiency"));
 const Education = dynamic(() => import("../containers/Education"));
+const Certifications = dynamic(() => import("../containers/Certifications"));
 const Experience = dynamic(() => import("../containers/Experience"));
 const Projects = dynamic(() => import("../containers/Projects"));
 const ContactUs = dynamic(() => import("../components/ContactUs"));
@@ -25,6 +26,7 @@ export default function Home({ githubProfileData }: { githubProfileData: GithubU
           <Proficiency />
           <Experience />
           <Education />
+          <Certifications />
           <Projects />
           {showContactUs ? <ContactUs /> : null}
           <GithubProfileCard {...githubProfileData} />

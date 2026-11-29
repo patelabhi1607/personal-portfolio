@@ -1,5 +1,6 @@
 import emoji from "react-easy-emoji";
 import {
+  CertificationType,
   EducationType,
   ExperienceType,
   FeedbackType,
@@ -142,6 +143,18 @@ export const educationInfo: EducationType[] = [
       "500+ LeetCode problems solved · 5★ HackerRank (Python, Problem Solving)",
       "Ranked 3rd in NCAT (National Creativity & Aptitude Test) — represented the university nationally",
     ],
+  },
+];
+
+export const certifications: CertificationType[] = [
+  {
+    name: "Claude Certified Associate - Foundations",
+    issuer: "Anthropic",
+    issued: "Nov 2026",
+    expires: "Nov 2027",
+    credentialId: "c8d99605-ed48-451f-8bf2-4a49cc7db098",
+    credentialUrl: "https://www.credly.com/badges/c8d99605-ed48-451f-8bf2-4a49cc7db098",
+    badge: "/img/certifications/claude-certified-associate-foundations.png",
   },
 ];
 
