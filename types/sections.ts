@@ -60,6 +60,18 @@ export type EducationType = {
   descBullets?: string[];
 };
 
+// * CERTIFICATIONS SECTION
+
+export type CertificationType = {
+  name: string;
+  issuer: string;
+  issued: string;
+  expires?: string;
+  credentialId?: string;
+  credentialUrl: string;
+  badge?: string;
+};
+
 // * EXPERIENCE SECTION
 
 export type ExperienceType = {

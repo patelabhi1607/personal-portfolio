@@ -12,7 +12,7 @@ const techTags: Record<string, string[]> = {
 const Projects = () => {
   return (
     <section id="projects" className="portfolio-section">
-      <p className="section-label">06. Projects</p>
+      <p className="section-label">07. Projects</p>
       <h2 className="section-heading">Things I&apos;ve Built</h2>
 
       <div className="projects-grid">
