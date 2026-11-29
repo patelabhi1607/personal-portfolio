@@ -305,7 +305,21 @@ body::before {
 }
 .cert-meta { color: var(--text-3) !important; font-family: var(--font-mono); font-size: 0.75rem !important; margin: 0 0 0.6rem 0 !important; }
 .cert-link { color: var(--accent) !important; font-family: var(--font-mono); font-size: 0.8rem; font-weight: 600; }
+.cert-card + .cert-card { margin-top: 1.25rem; }
 .cert-card:hover .cert-link { text-decoration: underline; }
+.cert-badge-placeholder {
+  width: 96px; height: 96px; flex-shrink: 0; border-radius: 16px;
+  display: flex; align-items: center; justify-content: center; font-size: 2.2rem;
+  background: var(--surface-2); border: 1px solid var(--border);
+}
+.cert-badge-placeholder i { background: var(--grad-solid); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.cert-courses { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.2rem; }
+.cert-course {
+  font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-2) !important;
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: 20px; padding: 3px 10px;
+  text-decoration: none !important; transition: var(--transition);
+}
+.cert-course:hover { color: var(--accent) !important; border-color: var(--accent); }
 @media (max-width: 576px) {
   .cert-card { flex-direction: column; align-items: flex-start; }
 }
