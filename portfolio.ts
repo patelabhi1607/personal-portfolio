@@ -16,7 +16,7 @@ export const greetings: GreetingsType = {
   name: "Abhishek Patel",
   title: "Hi all, I'm Abhishek",
   description:
-    "Senior Software Engineer specializing in backend, applied AI, and security — 6 years building distributed systems, microservices, and event-driven architectures in Python (FastAPI, Django, Kafka, Kubernetes). I pair GenAI engineering (RAG, agentic workflows, MCP, LLM evaluation) with hands-on security: IAM for a multi-tenant SaaS platform at 6sense, SIEM integrations at Qualys, and 25+ Splunk apps. Creator of Splunkbase, a large-scale enterprise app marketplace.",
+    "Senior Software Engineer specializing in backend, applied AI, and security — 6 years building distributed systems, microservices, and event-driven architectures in Python (FastAPI, Django, Kafka, Kubernetes). I pair GenAI engineering (RAG, agentic workflows, MCP, LLM evaluation) with hands-on security: IAM for a multi-tenant B2B SaaS platform at Hitachi Digital, SIEM integrations at Qualys, and 25+ Splunk apps. Creator of Splunkbase, a large-scale enterprise app marketplace.",
   resumeLink:
     "https://docs.google.com/document/d/14ixR5X48mip23jT-PdJit7stRGBG6CkP-os26Ykq1AY/edit",
 };
@@ -161,10 +161,10 @@ export const certifications: CertificationType[] = [
 export const experience: ExperienceType[] = [
   {
     role: "Senior Software Engineer",
-    company: "Hitachi Digital (ex-GlobalLogic) · Client: 6sense",
+    company: "Hitachi Digital (ex-GlobalLogic)",
     companyLogo: "/img/icons/common/globallogic_logo.svg",
     date: "May 2026 – Present",
-    desc: "Backend, IAM, and applied-AI engineering on the Platform Apps team for 6sense's multi-tenant B2B SaaS revenue platform.",
+    desc: "Backend, IAM, and applied-AI engineering for a multi-tenant B2B SaaS platform.",
     descBullets: [
       "Build backend services in Python 3, Django & FastAPI for a multi-tenant B2B SaaS platform, deployed on Kubernetes via Devtron with scheduled CronJobs and Swagger-generated service clients.",
       "Built Just-In-Time (JIT) access — an IAM capability on Descope letting users switch organizations without re-authenticating; added TOTP-based MFA to strengthen account security.",
