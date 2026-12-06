@@ -45,7 +45,7 @@ export const skillsSection: SkillsSectionType = {
       skills: [
         emoji("⚡ Building high-throughput async APIs with FastAPI, Django & Flask (Python 3 asyncio)"),
         emoji("⚡ Designing event-driven microservices with Kafka, RabbitMQ, Celery & WebSockets"),
-        emoji("⚡ Multi-tenant SaaS with idempotency, rate limiting, caching & back-pressure"),
+        emoji("⚡ High- and low-level design (HLD/LLD) for multi-tenant SaaS: idempotency, rate limiting, caching & back-pressure"),
       ],
       softwareSkills: [
         { skillName: "Python",     iconifyTag: "logos:python" },
@@ -67,7 +67,7 @@ export const skillsSection: SkillsSectionType = {
       lottieAnimationFile: "/lottie/skills/ethereum.json",
       skills: [
         emoji("⚡ Production RAG — hybrid retrieval (HNSW), reranking, semantic caching & hallucination mitigation"),
-        emoji("⚡ Agentic workflows & MCP (Claude Code, Devin); prompt engineering & tool calling"),
+        emoji("⚡ Agent-based workflows with MCP tool servers & tool calling (Claude Code, Devin); prompt engineering"),
         emoji("⚡ LLM evaluation harnesses and LoRA fine-tuning served on vLLM"),
       ],
       softwareSkills: [
@@ -103,9 +103,9 @@ export const skillsSection: SkillsSectionType = {
       title: "Cloud, DevOps & Observability",
       lottieAnimationFile: "/lottie/skills/cloudinfra.json",
       skills: [
-        emoji("⚡ Containerised workloads on Kubernetes (Devtron, CronJobs) & AWS (EC2, S3, Lambda)"),
+        emoji("⚡ Containerised workloads on Kubernetes (Devtron, CronJobs) & AWS (EC2, ECS, S3, Lambda, SQS, IAM)"),
         emoji("⚡ 25+ Splunk apps (ES, ITSI) and SIEM integrations for threat detection"),
-        emoji("⚡ CI/CD pipelines with Datadog, Prometheus & OpenTelemetry tracing"),
+        emoji("⚡ Observability with Datadog, Observe, Prometheus & OpenTelemetry tracing; CI/CD pipelines"),
       ],
       softwareSkills: [
         { skillName: "AWS",            iconifyTag: "logos:aws" },
