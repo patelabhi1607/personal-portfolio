@@ -148,6 +148,15 @@ export const educationInfo: EducationType[] = [
 
 export const certifications: CertificationType[] = [
   {
+    name: "Claude Certified Developer - Foundations",
+    issuer: "Anthropic",
+    issued: "Dec 2026",
+    expires: "Dec 2027",
+    credentialId: "22feeb33-4296-425b-a722-50f4f170cdca",
+    credentialUrl: "https://www.credly.com/badges/22feeb33-4296-425b-a722-50f4f170cdca",
+    badge: "/img/certifications/claude-certified-developer-foundations.png",
+  },
+  {
     name: "Claude Certified Associate - Foundations",
     issuer: "Anthropic",
     issued: "Nov 2026",
