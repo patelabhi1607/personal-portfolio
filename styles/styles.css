@@ -320,6 +320,11 @@ body::before {
   text-decoration: none !important; transition: var(--transition);
 }
 .cert-course:hover { color: var(--accent) !important; border-color: var(--accent); }
+.cert-skills { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.45rem 0 0; padding: 0; list-style: none; }
+.cert-skill {
+  font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-2);
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: 20px; padding: 2px 9px;
+}
 @media (max-width: 576px) {
   .cert-card { flex-direction: column; align-items: flex-start; }
 }

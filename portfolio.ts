@@ -148,6 +148,16 @@ export const educationInfo: EducationType[] = [
 
 export const certifications: CertificationType[] = [
   {
+    name: "Claude Certified Architect - Foundations",
+    issuer: "Anthropic",
+    issued: "Dec 2026",
+    expires: "Dec 2027",
+    credentialId: "fc2b2ec9-b06b-4ac5-a1b7-8659f655794d",
+    credentialUrl: "https://www.credly.com/badges/fc2b2ec9-b06b-4ac5-a1b7-8659f655794d",
+    badge: "/img/certifications/claude-certified-architect-foundations.png",
+    skills: ["AI System Design", "Claude Agent SDK", "Claude Code configuration", "Context Management", "Generative AI Architecture", "Large Language Models (LLMs)", "Multi-Agent Orchestration", "Production reliability", "Prompt Engineering", "Structured output", "Tool & MCP design"],
+  },
+  {
     name: "Claude Certified Developer - Professional",
     issuer: "Anthropic",
     issued: "Dec 2026",
@@ -155,6 +165,7 @@ export const certifications: CertificationType[] = [
     credentialId: "cf68fd29-131a-497f-bad9-ee157b2e0ad9",
     credentialUrl: "https://www.credly.com/badges/cf68fd29-131a-497f-bad9-ee157b2e0ad9",
     badge: "/img/certifications/claude-certified-developer-professional.png",
+    skills: ["AI Agent Security", "AI Incident Response", "Agent Fleet Operations", "Claude Reliability", "Cost and Latency", "LLM Evaluation", "LLM Observability", "Multi-Agent Orchestration", "Optimization", "Engineering"],
   },
   {
     name: "Claude Certified Developer - Foundations",
@@ -164,6 +175,7 @@ export const certifications: CertificationType[] = [
     credentialId: "22feeb33-4296-425b-a722-50f4f170cdca",
     credentialUrl: "https://www.credly.com/badges/22feeb33-4296-425b-a722-50f4f170cdca",
     badge: "/img/certifications/claude-certified-developer-foundations.png",
+    skills: ["Agent development", "Application Security", "Claude API integration", "Context engineering", "Eval & debugging", "MCP Server Development", "Model Optimization", "Prompt Engineering"],
   },
   {
     name: "Claude Certified Associate - Foundations",
@@ -173,6 +185,7 @@ export const certifications: CertificationType[] = [
     credentialId: "c8d99605-ed48-451f-8bf2-4a49cc7db098",
     credentialUrl: "https://www.credly.com/badges/c8d99605-ed48-451f-8bf2-4a49cc7db098",
     badge: "/img/certifications/claude-certified-associate-foundations.png",
+    skills: ["Claude Projects", "Knowledge Management", "Model Selection", "Output evaluation", "Prompt Engineering", "Responsible AI", "Troubleshooting", "Workflow Integration"],
   },
   {
     name: "Software Architecture",

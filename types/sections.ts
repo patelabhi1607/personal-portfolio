@@ -71,6 +71,7 @@ export type CertificationType = {
   credentialUrl?: string;
   badge?: string;
   courses?: { name: string; url: string }[];
+  skills?: string[];
 };
 
 // * EXPERIENCE SECTION
