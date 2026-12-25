@@ -25,6 +25,13 @@ const CertBody = ({ cert }: { cert: CertificationType }) => (
           View credential <i className="fa fa-external-link" />
         </span>
       )}
+      {cert.skills && (
+        <ul className="cert-skills" aria-label="Skills">
+          {cert.skills.map((sk) => (
+            <li key={sk} className="cert-skill">{sk}</li>
+          ))}
+        </ul>
+      )}
       {cert.courses && (
         <div className="cert-courses">
           {cert.courses.map((c) => (
